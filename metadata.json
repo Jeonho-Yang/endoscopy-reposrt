@@ -1,0 +1,8 @@
+{
+  "name": "EndoReport - 내시경 결과지 작성",
+  "description": "전문적인 내시경 검사 결과 보고서 작성 및 관리 도구",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
